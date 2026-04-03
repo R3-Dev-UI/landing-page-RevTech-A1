@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RevTech A1 — Next-Gen Gadget</title>
+
+  <!-- AOS Animation CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="overlay" id="overlay" onclick="closeMenu()"></div>
+
+  <!-- ── NAVBAR ── -->
+  <nav>
+    <div class="logo">RevTech</div>
+    <ul class="nav-links">
+      <li><a href="#features">Fitur</a></li>
+      <li><a href="#specs">Spesifikasi</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#pricing">Harga</a></li>
+    </ul>
+    <a href="#pricing" class="nav-cta">Beli Sekarang</a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#features" onclick="closeMenu()">Fitur</a>
+    <a href="#specs" onclick="closeMenu()">Spesifikasi</a>
+    <a href="#testimonials" onclick="closeMenu()">Review</a>
+    <a href="#pricing" onclick="closeMenu()">Harga</a>
+    <a href="#pricing" class="btn btn-primary" onclick="closeMenu()">Beli sekarang</a>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge" data-aos="fade-down">
+          <span></span> New Drop 2026
+        </div>
+        <h1 data-aos="fade-up" data-aos-delay="100">
+          The Future<br>is <span class="accent">Wearable</span><br>on Your Wrist.
+        </h1>
+        <p class="hero-desc" data-aos="fade-up" data-aos-delay="200">
+          RevTech A1 hadir dengan teknologi AI terdepan, layar AMOLED 120Hz,
+          dan daya tahan baterai hingga 7 hari. Lebih dari sekedar smartwatch ini adalah
+          pengalaman hidup yang terkoneksi.
+        </p>
+        <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+          <a href="#pricing" class="btn btn-primary">🛒 Order Sekarang</a>
+          <a href="#features" class="btn btn-outline">Explore Features →</a>
+        </div>
+        <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+          <div class="stat">
+            <div class="stat-num">7</div>
+            <div class="stat-label">Hari Baterai</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">120Hz</div>
+            <div class="stat-label">AMOLED Display</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">50+</div>
+            <div class="stat-label">Mode Olahraga</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-aos="fade-left" data-aos-delay="200">
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+        <div class="product-img-wrap">
+          <img src="smartwatch.png" alt="RevtechA1" class="product-img"/>
+          <div class="badge-float top-right">NEW</div>
+          <div class="badge-float bottom-left">AI-Powered</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURES ── -->
+  <section id="features">
+    <div class="text-center" data-aos="fade-up">
+      <div class="section-label">Kenapa RevTech A1?</div>
+      <h2 class="section-title">Fitur yang <span class="grad">Tak Tertandingi</span></h2>
+      <p class="section-sub">Dirancang untuk mereka yang tidak mau kompromi soal teknologi dan gaya hidup.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="feature-icon">🧠</div>
+        <div class="feature-title">AI Health Coach</div>
+        <div class="feature-desc">Asisten kesehatan pintar yang belajar dari kebiasaanmu dan memberikan saran personal setiap hari.</div>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="feature-icon">💓</div>
+        <div class="feature-title">Real-Time Heart Monitor</div>
+        <div class="feature-desc">Pemantauan detak jantung, SpO2, dan tekanan darah secara terus-menerus tanpa jeda.</div>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="feature-icon">🌊</div>
+        <div class="feature-title">Water Resistant 100m</div>
+        <div class="feature-desc">Sertifikasi IP68 + diving mode. Cocok untuk berenang, menyelam, hingga snorkeling.</div>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="feature-icon">⚡</div>
+        <div class="feature-title">Fast Charge 15 Menit</div>
+        <div class="feature-desc">Teknologi SuperCharge 45W — 15 menit cukup untuk tenaga seharian penuh.</div>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="feature-icon">📡</div>
+        <div class="feature-title">Dual GPS + GLONASS</div>
+        <div class="feature-desc">Navigasi ultra-presisi dengan dual frekuensi GPS dan GLONASS untuk akurasi 1 meter.</div>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+        <div class="feature-icon">🎵</div>
+        <div class="feature-title">32GB Offline Music</div>
+        <div class="feature-desc">Simpan hingga 8.000 lagu langsung di jam. Nikmati musik tanpa ponsel, di mana saja.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SPECS ── -->
+  <section id="specs">
+
+    <!-- KIRI: Foto produk -->
+    <div class="spec-visual" data-aos="fade-right">
+      <div class="spec-box">
+        <img src="smartwatch 2.png" alt="RevTech A1 Specs" class="spec-img"/>
+        <div class="spec-pills">
+          <div class="spec-pill">AMOLED 1.5"</div>
+          <div class="spec-pill">Titanium Frame</div>
+          <div class="spec-pill">Wear OS 4</div>
+          <div class="spec-pill">LTE Ready</div>
+          <div class="spec-pill">Always-On Display</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- KANAN: Spesifikasi teknis -->
+    <div data-aos="fade-left">
+      <div class="section-label">Spesifikasi Teknis</div>
+      <h2 class="section-title">Built to <span class="grad">Perform</span></h2>
+      <p class="section-sub">Setiap komponen dipilih dengan cermat untuk memberikan performa tertinggi dalam bodi yang tipis.</p>
+
+      <div class="specs-list">
+        <div class="spec-row"><span class="spec-key">Chipset</span><span class="spec-val">Nova Helio X9 Octa-Core</span></div>
+        <div class="spec-row"><span class="spec-key">Display</span><span class="spec-val">AMOLED 1.5" 454×454 px</span></div>
+        <div class="spec-row"><span class="spec-key">Battery</span><span class="spec-val">600 mAh / 7 Hari</span></div>
+        <div class="spec-row"><span class="spec-key">RAM / Storage</span><span class="spec-val">2GB / 32GB</span></div>
+        <div class="spec-row"><span class="spec-key">Water Resistant</span><span class="spec-val">IP68 / 100m</span></div>
+        <div class="spec-row"><span class="spec-key">Connectivity</span><span class="spec-val">BT 5.3, WiFi 6, LTE, NFC</span></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section id="testimonials">
+    <div class="text-center" data-aos="fade-up">
+      <div class="section-label">Ulasan Pengguna</div>
+      <h2 class="section-title">Mereka Sudah <span class="grad">Merasakannya</span></h2>
+      <p class="section-sub">Bergabung dengan 50.000+ pengguna yang telah mengubah gaya hidup mereka bersama RevTech A1.</p>
+    </div>
+
+    <div class="swiper mySwiper" data-aos="fade-up" data-aos-delay="200">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-text">"Saya sudah coba banyak smartwatch, tapi RevTech A1 benar-benar beda level. AI Health Coach-nya akurat banget, bahkan bisa deteksi saya kurang tidur sebelum saya sadar sendiri!"</div>
+            <div class="testi-author">
+              <div class="testi-avatar">RD</div>
+              <div><div class="testi-name">Rizal Darmawan</div><div class="testi-role">Software Engineer, Jakarta</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-text">"Layarnya mewah banget, warna-warnanya tajam dan terlihat jelas di bawah sinar matahari. Saya pakai untuk lari pagi setiap hari dan fitur GPS-nya super akurat. Recommended banget!"</div>
+            <div class="testi-author">
+              <div class="testi-avatar">SA</div>
+              <div><div class="testi-name">Sari Andriani</div><div class="testi-role">Fitness Coach, Surabaya</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-text">"Desainnya elegan, cocok dipake ke meeting formal maupun ke gym. Baterainya beneran tahan 7 hari, bukan janji marketing doang. Ini pembelian terbaik tahun ini!"</div>
+            <div class="testi-author">
+              <div class="testi-avatar">BH</div>
+              <div><div class="testi-name">Budi Hartono</div><div class="testi-role">Business Analyst, Bandung</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★☆</div>
+            <div class="testi-text">"Fast charge 15 menit itu bukan bohong. Pas lagi buru-buru, charge sebentar sudah cukup buat seharian. Mode renangnya juga oke, sudah saya test di kolam renang olimpik."</div>
+            <div class="testi-author">
+              <div class="testi-avatar">NP</div>
+              <div><div class="testi-name">Nadia Putri</div><div class="testi-role">Atlet Renang, Medan</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-text">"Sebagai developer, saya appreciate banget ekosistem appnya. Banyak app pihak ketiga yang support, dan notifikasi dari kode deployment bisa langsung masuk ke jam. Game changer!"</div>
+            <div class="testi-author">
+              <div class="testi-avatar">AF</div>
+              <div><div class="testi-name">Ahmad Fauzi</div><div class="testi-role">Full-Stack Developer, Yogyakarta</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- ── PRICING ── -->
+  <section id="pricing">
+    <div class="text-center" data-aos="fade-up">
+      <div class="section-label">Pilih Paketmu</div>
+      <h2 class="section-title">Harga yang <span class="grad">Transparan</span></h2>
+      <p class="section-sub">Tersedia tiga pilihan paket sesuai kebutuhan dan gaya hidupmu.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="plan-name">Essential</div>
+        <div class="plan-price">Rp 2,9<span style="font-size:1.2rem">Jt</span></div>
+        <div class="plan-period">Harga sudah termasuk PPN</div>
+        <div class="plan-desc">Cocok untuk pengguna yang baru mulai perjalanan smartwatch mereka.</div>
+        <ul class="plan-features">
+          <li>AMOLED 120Hz Display</li>
+          <li>AI Health Coach (Basic)</li>
+          <li>Heart Rate & SpO2 Monitor</li>
+          <li>GPS & GLONASS</li>
+          <li>7 Hari Baterai</li>
+          <li class="disabled">16GB Storage (bukan 32GB)</li>
+          <li class="disabled">Tanpa LTE</li>
+          <li class="disabled">Tanpa Titanium Frame</li>
+        </ul>
+        <a href="#" class="btn-plan btn-plan-outline">Pilih Essential</a>
+      </div>
+
+      <div class="price-card featured" data-aos="fade-up" data-aos-delay="100">
+        <div class="popular-badge">Most Popular</div>
+        <div class="plan-name">Pro</div>
+        <div class="plan-price">Rp 4,5<span style="font-size:1.2rem">Jt</span></div>
+        <div class="plan-period">Harga sudah termasuk PPN</div>
+        <div class="plan-desc">Pilihan terbaik untuk pengalaman penuh RevTech A1 tanpa kompromi.</div>
+        <ul class="plan-features">
+          <li>Semua fitur Essential</li>
+          <li>32GB Storage</li>
+          <li>LTE Standalone</li>
+          <li>Titanium Frame</li>
+          <li>AI Health Coach (Advanced)</li>
+          <li>Offline Music 8.000 lagu</li>
+          <li>NFC & eSIM</li>
+          <li>Garansi 2 Tahun</li>
+        </ul>
+        <a href="#" class="btn-plan btn-plan-filled">Pilih Pro</a>
+      </div>
+
+      <div class="price-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="plan-name">Elite Bundle</div>
+        <div class="plan-price">Rp 6,2<span style="font-size:1.2rem">Jt</span></div>
+        <div class="plan-period">Harga sudah termasuk PPN</div>
+        <div class="plan-desc">Paket lengkap dengan aksesori eksklusif dan layanan prioritas selama 3 tahun.</div>
+        <ul class="plan-features">
+          <li>Semua fitur Pro</li>
+          <li>3 Strap Premium (Leather, Sport, Metal)</li>
+          <li>Wireless Charger Pad</li>
+          <li>Priority 24/7 Support</li>
+          <li>Garansi 3 Tahun</li>
+          <li>Engrave Nama Gratis</li>
+          <li>Exclusive Box Packaging</li>
+          <li>Lifetime Software Update</li>
+        </ul>
+        <a href="#" class="btn-plan btn-plan-outline">Pilih Elite</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA BANNER ── -->
+  <div id="cta-banner" data-aos="zoom-in">
+    <h2 class="cta-title">Siap Upgrade<br>Gaya Hidup Kamu? <span class="cta-grad">⚡</span></h2>
+    <p class="cta-sub">Stok terbatas! Pre-order sekarang dan dapatkan free strap senilai Rp 299.000.</p>
+    <div class="cta-actions">
+      <a href="#pricing" class="btn btn-primary">🛒 Pre-Order Sekarang</a>
+      <a href="#features" class="btn btn-outline">Pelajari Lebih Lanjut</a>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-logo">RevTech A1</div>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Support</a>
+      <a href="#">Careers</a>
+    </div>
+    <div class="footer-copy">© 2026 RevTech A1. All rights reserved.</div>
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <!-- Swiper JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
